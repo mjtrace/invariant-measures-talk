@@ -1,1 +1,0 @@
-# invariant-measures-talk
